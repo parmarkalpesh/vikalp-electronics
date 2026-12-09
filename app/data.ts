@@ -3,7 +3,7 @@ const vercelOrigin = process.env.VERCEL_PROJECT_PRODUCTION_URL
   : 'https://vikalp-electronics.vercel.app';
 export const origin = (process.env.NEXT_PUBLIC_SITE_URL || vercelOrigin).replace(/\/$/, '');
 export const phone = '+919374170929';
-export const profile = 'https://share.google/8UBPLmqHjFPeUCVdw';
+export const profile = 'https://share.google/egwPJEHz4w5xH08WP';
 export const address = 'Shop No. 1, Murlidhar Nagar 1, Gokul Nagar, Jamnagar, Gujarat 361004';
 export const services = [
  {slug:'ac-repair-jamnagar',name:'Air conditioning',short:'AC repair & servicing',icon:'air',tag:'Breathe easy',desc:'From a seasonal service to a cooling problem, get your comfort back on track.',intro:'AC repair and servicing in Jamnagar for homes and businesses. Contact Vikalp for cooling issues, routine maintenance, installation enquiries and service visits.',issues:['AC running but not cooling well','Water dripping from the indoor unit','Unusual noise or airflow problems','Seasonal cleaning and maintenance'],care:'Tell us whether your AC is a split or window model, its brand, and what has changed. A technician can assess the fault and explain the work needed. Gas charging should follow a diagnosis, rather than being assumed to fix every cooling issue.'},
@@ -22,7 +22,7 @@ export const services = [
 ];
 export const faqs = [
  ['Which services does Vikalp offer in Jamnagar?','We handle enquiries for AC repair and servicing, refrigeration, washing machines, electrical work, CCTV installation and maintenance, and RO water purifier servicing. Select a service or call us to discuss your appliance.'],
- ['Where is Vikalp located?','You can find Vikalp Electric & Electronic at Murlidhar Nagar-1, Radar Road, Pavan Chakki, Gokul Nagar, Jamnagar, Gujarat 361006. Use our Google Maps link for directions.'],
+ ['Where is Vikalp located?','You can find Vikalp Electric & Electronic at Murlidhar Nagar-1, Radar Road, Pavan Chakki, Gokul Nagar, Jamnagar, Gujarat 361004. Use our Google Maps link for directions.'],
  ['How can I arrange a service visit?','Submit our contact form, call +91 93741 70929 or send a WhatsApp enquiry with your appliance, the problem and your locality. The team will confirm service availability and a suitable time directly.'],
  ['How much will a repair cost?','The cost depends on the appliance, the fault, any parts needed and your location. Ask about inspection charges and request a quote before approving repair work.'],
  ['Can I contact you outside regular hours?','Our supplied Google business profile lists the shop as open 24 hours. Call to confirm current availability; technician visits and response times are arranged directly.'],
@@ -68,7 +68,7 @@ export const business = {
     {'@type': 'Place', name: 'Gulabnagar, Jamnagar'},
   ],
   sameAs: [
-    'https://share.google/8UBPLmqHjFPeUCVdw',
+    'https://share.google/egwPJEHz4w5xH08WP',
     'https://www.instagram.com/vikalpelectronic_jamnagar/',
     'https://maps.app.goo.gl/fsQ6cfAsD2zguWpf9',
   ],

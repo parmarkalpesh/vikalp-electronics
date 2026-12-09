@@ -118,7 +118,7 @@ const organizationSchema = {
     addressCountry: 'IN',
   },
   sameAs: [
-    'https://share.google/8UBPLmqHjFPeUCVdw',
+    'https://share.google/egwPJEHz4w5xH08WP',
     'https://www.instagram.com/vikalpelectronic_jamnagar/',
     'https://maps.app.goo.gl/fsQ6cfAsD2zguWpf9',
   ],
